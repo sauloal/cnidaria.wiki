@@ -1,13 +1,19 @@
-Welcome to the cnidaria wiki!
+# Welcome to the cnidaria wiki!
 
-Please visit: http://sauloal.github.io/cnidaria
+# Please visit: 
+http://sauloal.github.io/cnidaria
 
-It has been tested with:
+# It has been tested with:
+
 Ubuntu >= 13.4
+
 libboost >= 1.50
+
 gcc >= 4.8
 
-For ubuntu 12:
+
+
+# For ubuntu 12:
 sudo apt-add-repository ppa:boost-latest -y
 
 sudo apt-add-repository ppa:mapnik/boost-backports-1-54 -y

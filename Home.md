@@ -1,4 +1,13 @@
 # Welcome to the cnidaria wiki!
+* [[Home]]
+* [[Get]]
+* [[Test]]
+* [[Output]]
+* Run
+  - [[Automatically|Run-Automatically]]
+  - [[Manually|Run-Manually]]
+* [[Compile]]
+
 ## It has been tested with:
 Ubuntu >= 12+
 

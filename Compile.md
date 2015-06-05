@@ -1,4 +1,9 @@
 # Compile from source
+# To compile
+libboost >= 1.50
+
+gcc >= 4.8
+
 # For ubuntu 12:
 ```bash
 sudo apt-add-repository ppa:boost-latest -y

@@ -4,51 +4,12 @@
 http://sauloal.github.io/cnidaria
 
 # It has been tested with:
+## To run
+Ubuntu >= 12+
 
-Ubuntu >= 13.4
-
+# To compile
 libboost >= 1.50
-
 gcc >= 4.8
-
-
-
-# For ubuntu 12:
-sudo apt-add-repository ppa:boost-latest -y
-
-sudo apt-add-repository ppa:mapnik/boost-backports-1-54 -y
-
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y
-
-sudo apt-get clean -qq
-
-sudo apt-get update -qq
-
-sudo apt-get install -y libboost1.54-all-dev swig libc6-i386 lib32stdc++6 make git
-
-sudo apt-get install -y python python-setuptools python-numpy python-pandas python-matplotlib python-cogent python-imaging python-qt4 python-pip python-lxml
-
-sudo apt-get install g++-4.8
-
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
-
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
-
-sudo easy_install ete2
-
-sudo easy_install hcluster
-
-git clone git@github.com:sauloal/cnidaria.git
-
-cd cnidaria
-
-sed -i 's/TIME_UTC/TIME_UTC_/' src/libs/threadpool/boost/./threadpool/./detail/../task_adaptors.hpp
-
-
-
-
-
-
 
 # Cnidaria
 
@@ -72,25 +33,32 @@ Contact: Saulo Aflitos - [sauloal@gmail.com](mailto:sauloal@gmail.com)
 
 Supplementary information: Supplementary data are available at Bioinformatics online.
 
-# How to run
+# How to get
+## Your own Ubuntu machine
+<pre>git clone https://github.com/sauloal/cnidaria
+</pre>
 
 ## Docker
-
 You can find the docker recipes at src/docker.
 
-You can install cnidaria on docker by:
-
+You can download Cnidaria on docker by running:
 <pre>$ docker pull sauloal/cnidaria_full
-$ docker run -it --rm -v $PWD/data/:/home/cnidaria/cnidaria/data sauloal/cnidaria_full bash
+</pre>
+
+To run Cnidaria on a folder called INPUT:
+<pre>docker run -it --rm -v $PWD/INPUT/:/home/cnidaria/cnidaria/data sauloal/cnidaria_full bash
+</pre>
+To verify:
+<pre>
 $ pwd
 /home/cnidaria/cnidaria
 $ ls data
-./ ../
+./ ../ YOUR_DATA
 </pre>
 
 Once inside the VM, as long as you save it on the data/ folder, all files (result or configuration) will be permanent.
 
-Files created outside the data/ folder will be deleted.
+**Files created outside the data/ folder will be deleted.**
 
 To leave the VM type 'exit'.
 
@@ -98,22 +66,21 @@ To install new programs use 'sudo'.
 
 Username: **cnidaria** Password: **cnidaria**
 
-## Test
 
-After [compiling](#compile):
-
-<pre>$ cd test
-$ make
+# How to test
+Either inside Docker or in your own installation:
+<pre> make test
 </pre>
 
-It will download 15 fungi genomes from NCBI, extract its 21-mers and run cnidaria on it. The output should be:
-
+It will decompress 15 fungi genomes, extract their 21-mers and run cnidaria on it. 
 The test takes approx. 30 min to run
  The raw data amounts to 301 Mb
- The jellyfish data amounts to 2.0 Gb
- The cnidaria data amounts to 1.7 Mb
+ The Jellyfish data amounts to 2.0 Gb
+ The Cnidaria data amounts to 1.7 Mb
 
-<pre class="prewrap">$ ls -sh1 data/fungi
+The output should be:
+Input fasta and Jellyfish databases:
+<pre>$ ls -sh1 test/data/fungi
 total 2.3G
 4.0K Aspergillus_fumigatus_uid14003
  29M Aspergillus_fumigatus_uid14003.fasta
@@ -190,12 +157,15 @@ total 2.3G
  65M Zygosaccharomyces_rouxii_CBS_732_uid39573.fasta.21.jf
 4.0K Zygosaccharomyces_rouxii_CBS_732_uid39573.fasta.21.jf.timming
 4.0K Zygosaccharomyces_rouxii_CBS_732_uid39573.sh
+</pre>
 
-$ ls out/
+The output:
+<pre>
+$ ls test/out/
 Makefile
 test/
 
-$ ls out/test/
+$ ls test/out/test/
 total 1.2M
  12K Makefile
  28K test_0001_0001.cnm
@@ -242,7 +212,10 @@ total 1.2M
    0 test.json.pngok
 4.0K test.log
    0 test.ok
+</pre>
 
+The phylogenetic trees:
+<pre>
 $ cat test.json.no_scale.jaccard_dissimilarity.nj.tree
                               /-Cryptococcus neoformans var JEC21 uid10698
                     /edge.0--|
@@ -274,105 +247,38 @@ $ cat test.json.no_scale.jaccard_dissimilarity.nj.tree
 
 $ cat test.json.no_scale.jaccard_dissimilarity.nj
 (((Cryptococcus_neoformans_var_JEC21_uid10698:0.0178604557174,Cryptococcus_gattii_WM276:0.0173134981567):0.4993077284,(((Aspergillus_niger_CBS_513_88_uid19263:0.345930782661,Aspergillus_oryzae_RIB40_uid28175:0.346370249728):0.034782079948,Aspergillus_fumigatus_uid14003:0.385379378235):0.0393350255391,Aspergillus_nidulans_FGSC_A4_uid13961:0.426129781102):0.0548021380182):0.0111478680149,('Neurospora crassa uid132':0.432396815528,Yarrowia_lipolytica_CLIB122_uid12414:0.44897381579):0.0177549831691,((Candida_dubliniensis_CD36_uid38659:0.416702677849,(Zygosaccharomyces_rouxii_CBS_732_uid39573:0.408443601479,(Kluyveromyces_lactis_NRRL_Y-1140_uid12377:0.395501824207,(Candida_glabrata_CBS138_uid12376:0.383440146903,Saccharomyces_cerevisiae_uid128:0.373946775161):0.0135771064445):0.0234388374394):0.0488771035835):0.0164746506052,Schizosaccharomyces_pombe_uid127:0.469881795743):0.013057881288);
-
 </pre>
 
-## Install
-
-### Minimum requirements:
-
-**Ubuntu >= 13.4**
-
-<pre>$ lsb_release -a
-No LSB modules are available.
-Distributor ID: Ubuntu
-Description:    Ubuntu 14.04.2 LTS
-Release:        14.04
-Codename:       trusty
+# How to run:
+from inside cnidaria folder, add scripts folder to your path:
+- add script folder to your PATH by:
+    - type, from this folder, every time you open a new terminal
+<pre>
+export PATH=$PWD/scripts:$PATH
 </pre>
 
-**libboost >= 1.50**
-
-<pre>$ dpkg -s libboost-dev | grep 'Version'
-Version: 1.54.0.1ubuntu1
-
-$ cat /usr/include/boost/version.hpp | grep "BOOST_LIB_VERSION"
-//  BOOST_LIB_VERSION must be defined to be the same as BOOST_VERSION
-#define BOOST_LIB_VERSION "1_54"
+    - add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
+<pre>
+echo "export PATH=$PWD/scripts:$PATH" >> $HOME/.bashrc
 </pre>
 
-**gcc >= 4.8**
+## choose kmer size
+Edit scripts/jf_opts and select k-mer size
 
-<pre>$ gcc -v  
-gcc version 4.8.2 (Ubuntu 4.8.2-19ubuntu1)
+## verify if samtools is installed (_only if working with BAM/CRAM_)
+**Make sure samtools is in your PATH**
+<pre>
+samtools
 </pre>
 
-### <a name="compile"></a>To re-compile code:
+## how to generate jf database files:
+*   jf_from_fasta.sh converts FASTA to JF.
+*   jf_from_fastq.sh converts FASTA to JF.
+*   jf_from_cram.sh converts CRAM to JF (requires samtools >= 1.1 in PATH).
+*   jf_from_bam.sh converts BAM to JF (requires samtools >= 1.1 in PATH).
 
-<pre>$ bash INSTALL.2.compile
-</pre>
 
-### To install the system requirements:
-
-<pre>$ sudo bash INSTALL.1.requirements
-</pre>
-
-The compilation creates a python library called _cnidariapy.so, a shared library for python.
-
-## Setup
-
-### how to generate jf database files:
-
-In analysis/data/converters you can find helper scripts.
-
-*   fasta2jf.sh converts FASTA to JF.
-*   cram2jf.sh converts CRAM to JF (requires recent samtools).
-*   bam2jf.sh converts BAM to JF (requires samtools).
-
-### Go to the folder where your fasta files are
-
-Symlink jopts, fasta2jf.sh, cram2jf.sh, bam2jf.sh and run.sh from analysis/data/converters.
-
-Edit jopts to match your kmer requirements and the jellyfish/samtools executables
-
-The jopts file should have the path to your jellyfish and samtools executables as well as the kmer size. Samtools is only needed if you are importing BAM/CRAM files
-
-<pre class="prewrap">JELLYFISH=/home/user/cnidaria/src/libs/Jellyfish/bin/jellyfish
-SAMTOOLS=/home/user/bin/samtools/samtools-1.1/samtools
-
-KSIZE=21
-
-if [[ "$KSIZE" == 31 ]]; then
-MER_SIZE=31
-HASH_SIZE=4G
-fi
-
-if [[ "$KSIZE" == 21 ]]; then
-MER_SIZE=21
-HASH_SIZE=1G
-fi
-
-if [[ "$KSIZE" == 17 ]]; then
-MER_SIZE=17
-HASH_SIZE=512M
-fi
-
-if [[ "$KSIZE" == 15 ]]; then
-MER_SIZE=15
-HASH_SIZE=256M
-fi
-
-if [[ "$KSIZE" == 11 ]]; then
-MER_SIZE=11
-HASH_SIZE=128M
-fi
-
-COUNTER_LEN=7
-OUT_COUNTER_LEN=1
-JCMD="${JELLYFISH} count -m ${MER_SIZE} -s ${HASH_SIZE} -t 5 -F 300 --disk --counter-len=${COUNTER_LEN} --out-counter-len=${OUT_COUNTER_LEN} --canonical"
-ulimit -Sn 4096
-</pre>
-
+## Go to the folder where your fasta files are:
 Run ./run.sh
 
 It will search for all fasta/cram/bam under the current folder and convert them to JF.
@@ -613,10 +519,91 @@ optional arguments:
   --infile INFILE       Input CNE file
 </pre>
 
+
+
 Example: This will generate a fasta file containing all k-mers present in species 1 and absent in species 2 and 3.
 
 <pre>scripts/cnidaria_cne_filter.py --infile test01.cne --require "Species 01" --forbids "Species 02,Species 03" --out "test01_s1_not_s23"
 </pre>
+
+
+
+# Compile from source
+# For ubuntu 12:
+sudo apt-add-repository ppa:boost-latest -y
+
+sudo apt-add-repository ppa:mapnik/boost-backports-1-54 -y
+
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y
+
+sudo apt-get clean -qq
+
+sudo apt-get update -qq
+
+sudo apt-get install -y libboost1.54-all-dev swig libc6-i386 lib32stdc++6 make git
+
+sudo apt-get install -y python python-setuptools python-numpy python-pandas python-matplotlib python-cogent python-imaging python-qt4 python-pip python-lxml
+
+sudo apt-get install g++-4.8
+
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+
+sudo easy_install ete2
+
+sudo easy_install hcluster
+
+git clone git@github.com:sauloal/cnidaria.git
+
+cd cnidaria
+
+sed -i 's/TIME_UTC/TIME_UTC_/' src/libs/threadpool/boost/./threadpool/./detail/../task_adaptors.hpp
+
+
+### Minimum requirements:
+
+**Ubuntu >= 13.4**
+
+<pre>$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 14.04.2 LTS
+Release:        14.04
+Codename:       trusty
+</pre>
+
+**libboost >= 1.50**
+
+<pre>$ dpkg -s libboost-dev | grep 'Version'
+Version: 1.54.0.1ubuntu1
+
+$ cat /usr/include/boost/version.hpp | grep "BOOST_LIB_VERSION"
+//  BOOST_LIB_VERSION must be defined to be the same as BOOST_VERSION
+#define BOOST_LIB_VERSION "1_54"
+</pre>
+
+**gcc >= 4.8**
+
+<pre>$ gcc -v  
+gcc version 4.8.2 (Ubuntu 4.8.2-19ubuntu1)
+</pre>
+
+### <a name="compile"></a>To re-compile code:
+
+<pre>$ bash INSTALL.2.compile
+</pre>
+
+### To install the system requirements:
+
+<pre>$ sudo bash INSTALL.1.requirements
+</pre>
+
+The compilation creates a python library called _cnidariapy.so, a shared library for python.
+
+
+
+
 
 This project is maintained by [sauloal](https://github.com/sauloal)
 

@@ -7,13 +7,6 @@ http://sauloal.github.io/cnidaria
 ## To run
 Ubuntu >= 12+
 
-# To compile
-libboost >= 1.50
-
-gcc >= 4.8
-
-# Cnidaria
-
 *   [Download **ZIP File**](https://github.com/sauloal/cnidaria/zipball/master)
 *   [Download **TAR Ball**](https://github.com/sauloal/cnidaria/tarball/master)
 *   [View On **GitHub**](https://github.com/sauloal/cnidaria)

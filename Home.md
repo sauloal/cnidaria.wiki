@@ -9,6 +9,7 @@ Ubuntu >= 12+
 
 # To compile
 libboost >= 1.50
+
 gcc >= 4.8
 
 # Cnidaria
@@ -250,15 +251,16 @@ $ cat test.json.no_scale.jaccard_dissimilarity.nj
 </pre>
 
 # How to run:
-from inside cnidaria folder, add scripts folder to your path:
-- add script folder to your PATH by:
+from inside cnidaria folder, add "scripts" folder to your PATH by:
     - type, from this folder, every time you open a new terminal
-<pre>
-export PATH=$PWD/scripts:$PATH
+
+<pre>export PATH=$PWD/scripts:$PATH
+
 </pre>
 
     - add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
-<pre>
+
+<pre>export PATH=$PWD/scripts:$PATH
 echo "export PATH=$PWD/scripts:$PATH" >> $HOME/.bashrc
 </pre>
 

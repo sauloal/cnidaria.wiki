@@ -2,7 +2,7 @@
     - [Requirements](#requirements)
 * Summary
     - [For the impatient](#for-the-impatient)
-    - [To Run on Ubuntu 12 (compilation required. run before previous commands)](##to-run-on-ubuntu-12-compilation-required-run-before-previous-commands)
+    - [To Run on Ubuntu 12 (compilation required. run before previous commands)](#to-run-on-ubuntu-12-compilation-required-run-before-previous-commands)
     - [To recompile on Ubuntu 14 (if you feel adventurous)](#to-recompile-on-ubuntu-14-if-you-feel-adventurous)
 * For the patient
     - Before running

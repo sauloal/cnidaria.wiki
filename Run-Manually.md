@@ -1,20 +1,25 @@
-### Manually
+# Output Files
+## JSON File
+## Complete File (.cne)
+# Filter For Presence/Absence
 
 Alternatively, you can run scripts/cnidaria.py, the main program, for the analysis.
 
-<pre>$ scripts/cnidaria.py -h
+```bash
+$ scripts/cnidaria.py -h
 
 #usage: cnidaria.py [-h] [-out [OUT_FILE]] [-thr [NUM_THREADS]] [-min [MINVAL]]
 #                   [-se [SAVE_EVERY]] [-np [NUM_PIECES]] [-pn [PIECE_NUM]]
 #                   [-n] [-d] [-me] [-nm] [-ec] [-nem]
 #                   infiles [infiles ...]
-</pre>
+```
 
-## Output Files
+# Output Files
 
-### JSON File
+## JSON File
 
-<pre>{
+```bash
+{
 "num_infiles":3,                 => number of sequences
 "num_srcfiles":3,                => number of files (might not be the same as number of sequences)
 "num_combinations":0,            => not used
@@ -55,24 +60,26 @@ Alternatively, you can run scripts/cnidaria.py, the main program, for the analys
 [[[0,0,0],
 [0,322007966,2291597],
 [0,0,0]]]}
-</pre>
+```
 
-### Complete File (.cne)
+## Complete File (.cne)
 
-<pre>[JSON_POS][ [KMER_BYTES][DATA_BYTES] X complete_registers ][JSON][/EOF]
+```bash
+[JSON_POS][ [KMER_BYTES][DATA_BYTES] X complete_registers ][JSON][/EOF]
 
 JSON_POS           = [INT64] coordinates, in byte, for JSON in the END of current file
 KMER_BYTES         = obtained from JSON (for 31, 8)
 DATA_BYTES         = obtained from JSON (for  3, 1)
 complete_registers = obtained from JSON
 JSON               = JSON string until the end of file (EOF) containing all variables
-</pre>
+```
 
-## Filter For Presence/Absence
+# Filter For Presence/Absence
 
 srcipts cnidaria_cne_filter.py
 
-<pre>usage: cnidaria_cne_filter.py [-h] [--dry] [--titles TITLES] [--sep SEP]
+```bash
+usage: cnidaria_cne_filter.py [-h] [--dry] [--titles TITLES] [--sep SEP]
                               [--out OUT] [--format {fasta,lst,tab}]
                               [--print_every PRINT_EVERY] [--piece PIECE]
                               [--pieces PIECES]
@@ -102,11 +109,12 @@ optional arguments:
                         Forbidden sample
   --forbids FORBIDS     Forbidden samples (comma separated)
   --infile INFILE       Input CNE file
-</pre>
+```
 
 
 
 Example: This will generate a fasta file containing all k-mers present in species 1 and absent in species 2 and 3.
 
-<pre>scripts/cnidaria_cne_filter.py --infile test01.cne --require "Species 01" --forbids "Species 02,Species 03" --out "test01_s1_not_s23"
-</pre>
+```bash
+scripts/cnidaria_cne_filter.py --infile test01.cne --require "Species 01" --forbids "Species 02,Species 03" --out "test01_s1_not_s23"
+```

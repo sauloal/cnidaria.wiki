@@ -1,10 +1,5 @@
 # Welcome to the cnidaria wiki!
-
-# Please visit: 
-http://sauloal.github.io/cnidaria
-
-# It has been tested with:
-## To run
+## It has been tested with:
 Ubuntu >= 12+
 
 *   [Download **ZIP File**](https://github.com/sauloal/cnidaria/zipball/master)

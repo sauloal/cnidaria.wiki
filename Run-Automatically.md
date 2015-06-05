@@ -1,25 +1,39 @@
+* [How to run](#how-to-run)
+    - [choose kmer size](#choose-kmer-size)
+    - verify if samtools is installed (_only if working with BAM/CRAM_)
+    - how to generate jf database files:
+        - Create a filelist.csv file
+        - Create a test_def.csv file
+    - Run
+        - Automatically
+            - Create a Makefile
+            - Run Makefile
+            - To create HTML report
+
 # How to run:
 from inside cnidaria folder, add "scripts" folder to your PATH by:
-    - type, from this folder, every time you open a new terminal
+* type, from this folder, every time you open a new terminal
 
-<pre>export PATH=$PWD/scripts:$PATH
+```bash
+export PATH=$PWD/scripts:$PATH
+```
 
-</pre>
+* add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
 
-    - add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
-
-<pre>export PATH=$PWD/scripts:$PATH
+```bash
+export PATH=$PWD/scripts:$PATH
 echo "export PATH=$PWD/scripts:$PATH" >> $HOME/.bashrc
-</pre>
+```
 
 ## choose kmer size
 Edit scripts/jf_opts and select k-mer size
 
 ## verify if samtools is installed (_only if working with BAM/CRAM_)
 **Make sure samtools is in your PATH**
-<pre>
+```bash
+
 samtools
-</pre>
+```
 
 ## how to generate jf database files:
 *   jf_from_fasta.sh converts FASTA to JF.
@@ -28,32 +42,28 @@ samtools
 *   jf_from_bam.sh converts BAM to JF (requires samtools >= 1.1 in PATH).
 
 
-## Go to the folder where your fasta files are:
-Run ./run.sh
-
-It will search for all fasta/cram/bam under the current folder and convert them to JF.
-
 ### Create a filelist.csv file
+Create a filelist.csv file, a tab delimited file containing the name of your JF files and their "pretty" name:
 
-Create a filelist.csv file, a tab delimited file containg the name of your JF files and their "pretty" name:
-
-<pre>/home/user/cnidaria/data/input/spp1.fas.21.jf	Species 01
+```bash
+/home/user/cnidaria/data/input/spp1.fas.21.jf	Species 01
 /home/user/cnidaria/data/input/spp2.fas.21.jf	Species 02
 /home/user/cnidaria/data/input/spp3.fas.21.jf	Species 03
 /home/user/cnidaria/data/input/spp4.fas.21.jf	Species 04
 /home/user/cnidaria/data/input/spp5.fas.21.jf	Species 05
-</pre>
+```
 
 ### Create a test_def.csv file
 
 Create a test_def.csv file, a tab delimited file containing the run names
 
-<pre>test01	/home/user/cnidaria/data/input/spp1.fas.21.jf
+```bash
+test01	/home/user/cnidaria/data/input/spp1.fas.21.jf
 test01	/home/user/cnidaria/data/input/spp2.fas.21.jf
 test01  /home/user/cnidaria/data/input/spp3.fas.21.jf
 test01  /home/user/cnidaria/data/input/spp4.fas.21.jf
 test01  /home/user/cnidaria/data/input/spp5.fas.21.jf
-</pre>
+```
 
 ## Run
 
@@ -65,7 +75,8 @@ Create a Makefile for your runs by using scripts/gen_mkfile.py.
 
 It will create a Makefile for your analysis calling all programs in the correct order for: split, calculate, merge, generate statistics and plot graphs in one go
 
-<pre>$ scripts/gen_mkfile.py -h
+```bash
+$ scripts/gen_mkfile.py -h
 #usage: gen_mkfile.py [-h] [-thr [NUM_THREADS]] [-min [MINVAL]]
 #                     [-se [SAVE_EVERY]] [-me] [-nm] [-ec] [-nem]
 #                     file_list def_file out_dir kmer_size num_pieces
@@ -74,23 +85,26 @@ It will create a Makefile for your analysis calling all programs in the correct 
 $ ./gen_mkfile.py /home/user/cnidaria/data/filelist.csv \
   /home/user/cnidaria/data/test_def.csv \
   /home/user/cnidaria/data/output 21 20
-</pre>
+```
 
 #### Run Makefile
 
 Go to the output folder ( /home/user/cnidaria/data/output ) and run:
 
-<pre>$ make all
-</pre>
+```bash
+$ make all
+```
 
 Or do a specific run:
 
-<pre>$ make test01
-</pre>
+```bash
+$ make test01
+```
 
 the makefile contains:
 
-<pre># Run Cnidaria for each of the pieces
+```bash
+# Run Cnidaria for each of the pieces
 ulimit -c unlimited && time /home/user/cnidaria/scripts/cnidaria.py --export-complete \
 --num-pieces 20 --piece-num 1 --outfile test01 /home/user/cnidaria/data/input/spp{1,2,3,4,5}.fas.21.jf
 
@@ -112,11 +126,12 @@ cat test01_*_0020.json.count.csv > test01.all.count.csv
 
 # Convert trees into PNG
 /home/user/cnidaria/scripts/newick_to_png.py test01_00{01,02,...,19,20}_0020.json.no_scale.jaccard_dissimilarity.nj
-</pre>
+```
 
 The output files are:
 
-<pre># Results of individual pieces
+```bash
+# Results of individual pieces
 test01_0001_0020.cne
 test01_0001_0020.cnm
 test01_0001_0020.json
@@ -139,7 +154,7 @@ test01.json.no_scale.jaccard_dissimilarity.matrix
 test01.json.no_scale.jaccard_dissimilarity.nj
 test01.json.no_scale.jaccard_dissimilarity.nj.png
 test01.json.no_scale.jaccard_dissimilarity.nj.tree
-</pre>
+```
 
 **CNE** - a Cnidaria Complete Database file containing both k-mer and presence/absence list
 
@@ -155,10 +170,11 @@ test01.json.no_scale.jaccard_dissimilarity.nj.tree
 
 #### To create HTML report
 
-<pre>$ /home/user/cnidaria/scripts/report/stats_report.py test01.json \
+```bash
+$ /home/user/cnidaria/scripts/report/stats_report.py test01.json \
   /home/user/cnidaria/data/filelist.csv \
   test01.json.no_scale.jaccard_dissimilarity.nj
+```
 
-#which will generate:
-#test01_kmer_stats_report.html
-</pre>
+which will generate:
+test01_kmer_stats_report.html

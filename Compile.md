@@ -1,5 +1,6 @@
 # Compile from source
 # For ubuntu 12:
+```bash
 sudo apt-add-repository ppa:boost-latest -y
 
 sudo apt-add-repository ppa:mapnik/boost-backports-1-54 -y
@@ -29,46 +30,48 @@ git clone git@github.com:sauloal/cnidaria.git
 cd cnidaria
 
 sed -i 's/TIME_UTC/TIME_UTC_/' src/libs/threadpool/boost/./threadpool/./detail/../task_adaptors.hpp
-
+```
 
 ### Minimum requirements:
 
 **Ubuntu >= 13.4**
-
-<pre>$ lsb_release -a
+```bash
+$ lsb_release -a
 No LSB modules are available.
 Distributor ID: Ubuntu
 Description:    Ubuntu 14.04.2 LTS
 Release:        14.04
 Codename:       trusty
-</pre>
+```
 
 **libboost >= 1.50**
 
-<pre>$ dpkg -s libboost-dev | grep 'Version'
+```bash
+$ dpkg -s libboost-dev | grep 'Version'
 Version: 1.54.0.1ubuntu1
 
 $ cat /usr/include/boost/version.hpp | grep "BOOST_LIB_VERSION"
 //  BOOST_LIB_VERSION must be defined to be the same as BOOST_VERSION
 #define BOOST_LIB_VERSION "1_54"
-</pre>
+```
 
 **gcc >= 4.8**
-
-<pre>$ gcc -v  
+```bash
+$ gcc -v  
 gcc version 4.8.2 (Ubuntu 4.8.2-19ubuntu1)
-</pre>
+```
 
 ### <a name="compile"></a>To re-compile code:
 
-<pre>$ bash INSTALL.2.compile
-</pre>
+```bash
+$ bash INSTALL.2.compile
+```
 
 ### To install the system requirements:
 
-<pre>$ sudo bash INSTALL.1.requirements
-</pre>
+```bash
+$ sudo bash INSTALL.1.requirements
+```
 
 The compilation creates a python library called _cnidariapy.so, a shared library for python.
-
 

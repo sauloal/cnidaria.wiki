@@ -1,14 +1,14 @@
 * [How to run](#how-to-run)
     - [choose kmer size](#choose-kmer-size)
-    - verify if samtools is installed (_only if working with BAM/CRAM_)
-    - how to generate jf database files:
-        - Create a filelist.csv file
-        - Create a test_def.csv file
+    - [verify if samtools is installed (_only if working with BAM/CRAM_)](#verify-if-samtools-is-installed-only-if-working-with-bamcram)
+    - how to generate jf database files
+        - [Create a filelist.csv file](#create-a-filelistcsv-file)
+        - [Create a test_def.csv file](#create-a-test_defcsv-file)
     - Run
         - Automatically
-            - Create a Makefile
-            - Run Makefile
-            - To create HTML report
+            - [Create a Makefile](#create-a-makefile)
+            - [Run Makefile](#run-makefile)
+            - [To create HTML report](#to-create-html-report)
 
 # How to run:
 from inside cnidaria folder, add "scripts" folder to your PATH by:
@@ -35,7 +35,7 @@ Edit scripts/jf_opts and select k-mer size
 samtools
 ```
 
-## how to generate jf database files:
+## how to generate jf database files
 *   jf_from_fasta.sh converts FASTA to JF.
 *   jf_from_fastq.sh converts FASTA to JF.
 *   jf_from_cram.sh converts CRAM to JF (requires samtools >= 1.1 in PATH).

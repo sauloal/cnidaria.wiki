@@ -1,7 +1,7 @@
-# Output Files
-## JSON File
-## Complete File (.cne)
-# Filter For Presence/Absence
+* Output Files
+    - [JSON File](#json-file)
+    - [Complete File (.cne)](#complete-file-cne)
+* Filter For Presence/Absence
 
 Alternatively, you can run scripts/cnidaria.py, the main program, for the analysis.
 

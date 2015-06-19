@@ -10,6 +10,7 @@
 
 ## It has been tested with:
 Ubuntu >= 12+
+Fedora 22
 
 *   [Download **ZIP File**](https://github.com/sauloal/cnidaria/zipball/master)
 *   [Download **TAR Ball**](https://github.com/sauloal/cnidaria/tarball/master)

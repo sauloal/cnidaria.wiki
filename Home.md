@@ -8,6 +8,9 @@
   - [[Manually|Run-Manually]]
 * [[Compile]]
 
+## Watch
+[![See on youtube](http://img.youtube.com/vi/wwi--tzFjGc/0.jpg)](https://www.youtube.com/watch?v=wwi--tzFjGc)
+
 ## It has been tested with:
 Ubuntu >= 12+
 

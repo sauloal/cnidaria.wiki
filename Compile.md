@@ -1,3 +1,8 @@
+* Why?
+Why do you want to compile? Why?!
+There's no need to such drastic measures.
+Just run it. All required libraries are inside the package.
+
 * Compile from source
     - [Requirements](#requirements)
 * Summary
@@ -48,7 +53,7 @@ bash INSTALL.4.compile
 
 
 #For the patient
-##Before running
+##Before compiling
 ###Install system requirements (compulsory: requires root access)
 ```bash
 bash INSTALL.1.python_system_requirements

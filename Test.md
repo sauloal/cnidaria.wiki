@@ -175,7 +175,16 @@ $ cat test.json.no_scale.jaccard_dissimilarity.nj.tree
                    |                                        \-Saccharomyces cerevisiae uid128
                    |
                     \-Schizosaccharomyces pombe uid127
+</pre>
 
+Newick tree
+<pre>
 $ cat test.json.no_scale.jaccard_dissimilarity.nj
 (((Cryptococcus_neoformans_var_JEC21_uid10698:0.0178604557174,Cryptococcus_gattii_WM276:0.0173134981567):0.4993077284,(((Aspergillus_niger_CBS_513_88_uid19263:0.345930782661,Aspergillus_oryzae_RIB40_uid28175:0.346370249728):0.034782079948,Aspergillus_fumigatus_uid14003:0.385379378235):0.0393350255391,Aspergillus_nidulans_FGSC_A4_uid13961:0.426129781102):0.0548021380182):0.0111478680149,('Neurospora crassa uid132':0.432396815528,Yarrowia_lipolytica_CLIB122_uid12414:0.44897381579):0.0177549831691,((Candida_dubliniensis_CD36_uid38659:0.416702677849,(Zygosaccharomyces_rouxii_CBS_732_uid39573:0.408443601479,(Kluyveromyces_lactis_NRRL_Y-1140_uid12377:0.395501824207,(Candida_glabrata_CBS138_uid12376:0.383440146903,Saccharomyces_cerevisiae_uid128:0.373946775161):0.0135771064445):0.0234388374394):0.0488771035835):0.0164746506052,Schizosaccharomyces_pombe_uid127:0.469881795743):0.013057881288);
 </pre>
+
+Image:
+![](https://raw.githubusercontent.com/sauloal/cnidaria/gh-pages/test_0001_0001.json.no_scale.jaccard_dissimilarity.nj.png)
+
+
+https://raw.githubusercontent.com/sauloal/cnidaria/gh-pages/test_0001_0001.json.no_scale.jaccard_dissimilarity.nj.png

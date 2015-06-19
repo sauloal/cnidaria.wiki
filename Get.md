@@ -1,7 +1,18 @@
 # How to get
-## Your own Ubuntu machine
-<pre>git clone https://github.com/sauloal/cnidaria
-</pre>
+## Your own Linux machine (Ubuntu 12-15; Fedora 22)
+``` 
+git clone https://github.com/sauloal/cnidaria
+```
+or 
+```
+wget https://github.com/sauloal/cnidaria/archive/master.zip
+unzip master.zip
+```
+or
+```
+curl -o master.zip https://github.com/sauloal/cnidaria/archive/master.zip
+unzip master.zip
+```
 
 ## Docker
 You can find the docker recipes at src/docker.

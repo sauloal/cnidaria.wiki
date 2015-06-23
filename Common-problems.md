@@ -1,7 +1,7 @@
 # Common problems:
 ## Error when running make
 Why are you running make? do you really want to compile from source?
-If so, you have to install all system requirements
+If so, you have to install all system requirements in the [[Compile]] page
 
 ## Error running make test
 ```

@@ -78,8 +78,40 @@ It will create a Makefile for your analysis calling all programs in the correct 
 ```bash
 $ scripts/gen_mkfile.py -h
 #usage: gen_mkfile.py [-h] [-thr [NUM_THREADS]] [-min [MINVAL]]
-#                     [-se [SAVE_EVERY]] [-me] [-nm] [-ec] [-nem]
+#                     [-se [SAVE_EVERY]] [-me] [-nm] [-ec] [-nem] [-nimg]
 #                     file_list def_file out_dir kmer_size num_pieces
+#
+#Cnidaria Merger Makefile Creator
+#
+#positional arguments:
+#  file_list             file name mapping list
+#  def_file              definition file
+#  out_dir               output dir
+#  kmer_size             kmer size
+#  num_pieces            number of pieces
+#
+#optional arguments:
+#  -h, --help            show this help message and exit
+#  -thr [NUM_THREADS], --threads [NUM_THREADS]
+#                        Number of threads. Not compatible with COMPLETE
+#                        (default: 1)
+#  -min [MINVAL], --minval [MINVAL]
+#                        Minimum number of shared species to start counting
+#                        (default: 2)
+#  -se [SAVE_EVERY], --save-every [SAVE_EVERY]
+#                        Count every N k-mers. Speeds analysis while skipping
+#                        data (default: 1)
+#  -me, -merge, --merge-only
+#                        Merge only (default: False)
+#  -nm, -nomerge, --do-not-merge
+#                        Do not merge (default: True)
+#  -ec, -complete, --export-complete
+#                        Export COMPLETE database (default: False)
+#  -nem, -nomatrix, --no-export-matrix
+#                        DO NOT Export MATRIX database (default: True)
+#  -nimg, -noimage, --no-gen-image
+#                        DO NOT Generage PNG images (default: True)
+
 
 # ./gen_mkfile.py file_list def_file out_folder kmer_size number_of_pieces
 $ ./gen_mkfile.py /home/user/cnidaria/data/filelist.csv \

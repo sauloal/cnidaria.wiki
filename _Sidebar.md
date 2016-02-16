@@ -5,5 +5,6 @@
 * [[Common-Problems]]
 * Run
   - [[Automatically|Run-Automatically]]
+  - [[Semi-Automatically|Run-Semi-Automatically]]
   - [[Manually|Run-Manually]]
 * [[Compile]]

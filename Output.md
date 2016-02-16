@@ -5,6 +5,48 @@
 
 
 # Output Files
+## General
+0001_0020 means thread 1 out of 20.
+
+```bash
+# Results of individual pieces
+test01_0001_0020.cne
+test01_0001_0020.cnm
+test01_0001_0020.json
+test01_0001_0020.json.count.csv
+test01_0001_0020.json.csv
+test01_0001_0020.json.no_scale.jaccard_dissimilarity.matrix
+test01_0001_0020.json.no_scale.jaccard_dissimilarity.nj
+test01_0001_0020.json.no_scale.jaccard_dissimilarity.nj.png
+test01_0001_0020.json.no_scale.jaccard_dissimilarity.nj.tree
+
+# Global results
+test01.all.count.csv
+test01.all.csv
+test01.cne
+test01.cnm
+test01.json
+test01.json.count.csv
+test01.json.csv
+test01.json.no_scale.jaccard_dissimilarity.matrix
+test01.json.no_scale.jaccard_dissimilarity.nj
+test01.json.no_scale.jaccard_dissimilarity.nj.png
+test01.json.no_scale.jaccard_dissimilarity.nj.tree
+```
+
+**CNE** - a Cnidaria Complete Database file containing both k-mer and presence/absence list
+
+**JSON** - a Cnidaria Summary Database file containing only the matrix of shared/total k-mers counts
+
+**MATRIX** - a jaccard distance matrix calculated from the JSON file
+
+**NJ** - a NEWICK neighbour-joining tree based in MATRIX
+
+**PNG** - a tree image beased in NJ
+
+**.count.csv** - an ASCII art tree based in NJ
+
+**.csv** - an ASCII art tree based in NJ
 
 ## JSON File
 

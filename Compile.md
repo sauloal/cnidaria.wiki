@@ -1,7 +1,7 @@
-* Why?
+* **Why?
 Why do you want to compile? Why?!
 There's no need to such drastic measures.
-Just run it. All required libraries are inside the package.
+Just run it. All required libraries are inside the package.**
 
 * Compile from source
     - [Requirements](#requirements)

@@ -1,29 +1,23 @@
-
-
-
-
-# How to run:
-from inside cnidaria folder, add "scripts" folder to your PATH by:
+# Setup
+From inside Cnidaria folder, add "scripts" folder to your PATH by:
 * type, from this folder, every time you open a new terminal
 
-```bash
-export PATH=$PWD/scripts:$PATH
+- add script folder to your PATH by:
+    - type, from this folder, every time you open a new terminal
+```
+source enable.sh
 ```
 
-* add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
-
-```bash
-export PATH=$PWD/scripts:$PATH
+    - add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
+```
 echo "export PATH=$PWD/scripts:$PATH" >> $HOME/.bashrc
+echo "export PATH=$PWD/src/libs/Jellyfish/bin/:$PATH" >> $HOME/.bashrc
 ```
 
-## choose kmer size
-Edit scripts/jf_opts and select k-mer size
 
 ## verify if samtools is installed (_only if working with BAM/CRAM_)
 **Make sure samtools is in your PATH**
 ```bash
-
 samtools
 ```
 

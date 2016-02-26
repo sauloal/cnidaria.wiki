@@ -24,8 +24,8 @@ mkdir data/sample2 && cp <YOUR ORIGINAL DATA FOLDER 2>/*.fastq.gz data/sample2/
 
 ```
 make help
-USING PIGZ /usr/bin/pigz
 AVAILABLE COMMANDS: all, clean, print, help, json, maker, jfs
+
 
 DATA_BASE             ?= data  - base path for input
 OUT_BASE              ?= out   - base path for output

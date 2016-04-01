@@ -5,7 +5,9 @@
 * [[Output]]
 * [[Common-Problems]]
 * Run
+  - [[Automatically with docker|Run-Automatically---Docker]]
   - [[Automatically|Run-Automatically]]
+  - [[Semi-Automatically|Run-Semi-Automatically]]
   - [[Manually|Run-Manually]]
 * [[Compile]]
 

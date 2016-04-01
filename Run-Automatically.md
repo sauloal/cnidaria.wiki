@@ -3,9 +3,9 @@ Cnidaria can be run completely automatically using the Make system.
 
 -1- Put Cnidaria in your path: ```source enable.sh```
 
--2- Copy the ```test/Makefile``` to your folder of interest.
+-2- Copy the ```data/Makefile``` to your folder of interest.
 
-```cp test/Makefile <MY ANALYSIS FOLDER> && cd <MY ANALYSIS FOLDER>```
+```cp data/Makefile <MY ANALYSIS FOLDER> && cd <MY ANALYSIS FOLDER>```
 
 -3- Create a data folder ```mkdir data```
 
@@ -55,7 +55,7 @@ JELLY_KMER_SIZE=17 make
 
 To change the k-mer to 17, run cnidaria multithreaded with 2 threads and not generating images:
 ```
-CNIDARIA_NUM_PIECES=2 JELLY_KMER_SIZE=17 CNIDARIA_NOIMAGE make
+CNIDARIA_NUM_PIECES=2 JELLY_KMER_SIZE=17 CNIDARIA_NOIMAGE=1 make
 ```
 
 to see the parameters as they will be used:

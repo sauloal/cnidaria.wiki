@@ -34,9 +34,9 @@ NUM_SAMPLE_ROWS       ?= 40000 - number of rows to sample if sampling, must be m
 SAMPLEDATA                     - sample the data
 
 CNIDARIA_NUM_PIECES   ?= 1     - number of pieces for cnidaria to multithread
-CNIDARIA_NOIMAGE               - do not export images
-CNIDARIA_GENDB                 - create full database [slow]
-CNIDARIA_EXTRA_FILES           - add extra files to cnidaria
+CNIDARIA_NOIMAGE      ?= 1     - do not export images
+CNIDARIA_GENDB        ?= 1     - create full database [slow]
+CNIDARIA_EXTRA_FILES  ?= 1     - add extra files to cnidaria
 
 JELLY_KMER_SIZE       ?= 21    - kmer size
 JELLY_HASH_SIZE       ?= 1G    - hash size

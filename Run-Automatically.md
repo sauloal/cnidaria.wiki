@@ -76,47 +76,48 @@ CNIDARIA_EXTRA_FILES
 CNIDARIA_NOIMAGE      false
 CNIDARIA_NOIMAGE      false
 
-CURR_DIR              /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test
+CURR_DIR              /home/cnidaria/cnidaria/test
 DATA_BASE             data
-DATA_FOLDER           /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data
-FILE_LIST             /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/test_filelist.csv
-DEF_FILE              /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/test_def.csv
-OUT_MAKE              /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/out/test/Makefile
+DATA_FOLDER           /home/cnidaria/cnidaria/test/data
+FILE_LIST             /home/cnidaria/cnidaria/test/test_filelist.csv
+DEF_FILE              /home/cnidaria/cnidaria/test/test_def.csv
+OUT_MAKE              /home/cnidaria/cnidaria/test/out/test/Makefile
 OUT_BASE              out
-OUT_FILE              /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/out/test/test/test.json
-OUT_DIR               /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/out/test
+OUT_FILE              /home/cnidaria/cnidaria/test/out/test/test/test.json
+OUT_DIR               /home/cnidaria/cnidaria/test/out/test
 OUT_FOLDER            test
-JELLYFISH             /home/aflit001/dev/phylogenomics/phylogenomics_checkout/src/libs/Jellyfish/bin//jellyfish
+JELLYFISH             /home/cnidaria/cnidaria/src/libs/Jellyfish/bin//jellyfish
 
 INFOLDERS
 /home/cnidaria/cnidaria/test/data/Aspergillus_fumigatus
 /home/cnidaria/cnidaria/test/data/Aspergillus_nidulans
-/home/cnidaria/cnidaria/test/data/Aspergillus_niger 
-/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae 
-/home/cnidaria/cnidaria/test/data/Candida_dubliniensis 
+/home/cnidaria/cnidaria/test/data/Aspergillus_niger
+/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae
+/home/cnidaria/cnidaria/test/data/Candida_dubliniensis
 /home/cnidaria/cnidaria/test/data/Candida_glabrata
-/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii 
-/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans 
-/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis 
-/home/cnidaria/cnidaria/test/data/Neurospora_crassa 
-/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae 
-/home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe 
-/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica 
+/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii
+/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans
+/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis
+/home/cnidaria/cnidaria/test/data/Neurospora_crassa
+/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae
+/home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe
+/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica
 /home/cnidaria/cnidaria/test/data/Zygosaccharomyces_rouxii
 
 INJF
-/home/cnidaria/cnidaria/test/data/Aspergillus_fumigatus/21.jf 
-/home/cnidaria/cnidaria/test/data/Aspergillus_nidulans/21.jf 
-/home/cnidaria/cnidaria/test/data/Aspergillus_niger/21.jf 
-/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae/21.jf 
-/home/cnidaria/cnidaria/test/data/Candida_dubliniensis/21.jf 
-/home/cnidaria/cnidaria/test/data/Candida_glabrata/21.jf 
-/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii/21.jf 
-/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans/21.jf 
-/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis/21.jf 
-/home/cnidaria/cnidaria/test/data/Neurospora_crassa/21.jf 
-/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae/21.jf /home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe/21.jf 
-/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica/21.jf 
+/home/cnidaria/cnidaria/test/data/Aspergillus_fumigatus/21.jf
+/home/cnidaria/cnidaria/test/data/Aspergillus_nidulans/21.jf
+/home/cnidaria/cnidaria/test/data/Aspergillus_niger/21.jf
+/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae/21.jf
+/home/cnidaria/cnidaria/test/data/Candida_dubliniensis/21.jf
+/home/cnidaria/cnidaria/test/data/Candida_glabrata/21.jf
+/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii/21.jf
+/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans/21.jf
+/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis/21.jf
+/home/cnidaria/cnidaria/test/data/Neurospora_crassa/21.jf
+/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae/21.jf
+/home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe/21.jf
+/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica/21.jf
 /home/cnidaria/cnidaria/test/data/Zygosaccharomyces_rouxii/21.jf
 
 INCNE

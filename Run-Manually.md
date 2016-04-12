@@ -6,8 +6,8 @@ $ scripts/cnidaria.py -h
 ```bash
 6
 cnidaria version: 8
-build date      : Sep 29 2015
-build time      : 19:35:57
+build date      : Mar 31 2016
+build time      : 11:12:50
 usage: cnidaria.py [-h] [-out [OUT_FILE]] [-thr [NUM_THREADS]] [-min [MINVAL]]
                    [-se [SAVE_EVERY]] [-np [NUM_PIECES]] [-pn [PIECE_NUM]]
                    [-n] [-d] [-me] [-nm] [-ec] [-nem]

@@ -10,7 +10,7 @@ source enable.sh
 
     - add (only once) cnidaria/scripts to your $HOME/.bashrc and restart (only once) your terminal
 ```
-echo "export PATH=$PWD/scripts:$PATH" >> $HOME/.bashrc
+echo "export PATH=$PWD/scripts:$PATH"                 >> $HOME/.bashrc
 echo "export PATH=$PWD/src/libs/Jellyfish/bin/:$PATH" >> $HOME/.bashrc
 ```
 
@@ -64,7 +64,7 @@ It will create a Makefile for your analysis calling all programs in the correct 
 ```bash
 $ scripts/gen_mkfile.py -h
 usage: gen_mkfile.py [-h] [-thr [NUM_THREADS]] [-min [MINVAL]]
-                     [-se [SAVE_EVERY]] [-me] [-nm] [-ec] [-nem] [-nimg]
+                     [-se [SAVE_EVERY]] [-me] [-nm] [-ec] [-nem] [-img]
                      file_list def_file out_dir kmer_size num_pieces
 
 Cnidaria Merger Makefile Creator
@@ -95,8 +95,8 @@ optional arguments:
                         Export COMPLETE database (default: False)
   -nem, -nomatrix, --no-export-matrix
                         DO NOT Export MATRIX database (default: True)
-  -nimg, -noimage, --no-gen-image
-                        DO NOT Generage PNG images (default: True)
+  -img, -image, --gen-image
+                        Generage PNG images. Requires X11 (default: False)
 ```
 
 Example:
@@ -125,27 +125,27 @@ the makefile contains:
 
 ```bash
 # Run Cnidaria for each of the pieces
-ulimit -c unlimited && time /home/user/cnidaria/scripts/cnidaria.py --export-complete \
---num-pieces 20 --piece-num 1 --outfile test01 /home/user/cnidaria/data/input/spp{1,2,3,4,5}.fas.21.jf
+ulimit -c unlimited && time /home/cnidaria/cnidaria/scripts/cnidaria.py --export-complete \
+--num-pieces 20 --piece-num 1 --outfile test01 /home/cnidaria/cnidaria/data/input/spp{1,2,3,4,5}.fas.21.jf
 
 # Merge all the pieces
-ulimit -c unlimited && time /home/user/cnidaria/scripts/cnidaria.py --export-complete \
---num-pieces 20 --merge-only --outfile test01 /home/user/cnidaria/data/input/spp{1,2,3,4,5}.fas.21.jf
+ulimit -c unlimited && time /home/cnidaria/cnidaria/scripts/cnidaria.py --export-complete \
+--num-pieces 20 --merge-only --outfile test01 /home/cnidaria/cnidaria/data/input/spp{1,2,3,4,5}.fas.21.jf
 
 # Create statistics of the results
-/home/user/cnidaria/scripts/cnidaria_stats.py test01_0001_0020.json /home/user/cnidaria/data/filelist.csv
+/home/cnidaria/cnidaria/scripts/cnidaria_stats.py test01_0001_0020.json /home/cnidaria/cnidaria/data/filelist.csv
 ...
-/home/user/cnidaria/scripts/cnidaria_stats.py test01_0020_0020.json /home/user/cnidaria/data/filelist.csv
+/home/cnidaria/cnidaria/scripts/cnidaria_stats.py test01_0020_0020.json /home/cnidaria/cnidaria/data/filelist.csv
 
 # Verify if the merging occured well
-/home/user/cnidaria/scripts/verify_csvs.py test01_00{01,02,...,19,20}_0020.json.csv test01.json.csv
+/home/cnidaria/cnidaria/scripts/verify_csvs.py test01_00{01,02,...,19,20}_0020.json.csv test01.json.csv
 
 # Merge statistics in single files
 cat test*.json.csv               > test01.all.csv
 cat test01_*_0020.json.count.csv > test01.all.count.csv
 
 # Convert trees into PNG
-/home/user/cnidaria/scripts/newick_to_png.py test01_00{01,02,...,19,20}_0020.json.no_scale.jaccard_dissimilarity.nj
+/home/cnidaria/cnidaria/scripts/newick_to_png.py test01_00{01,02,...,19,20}_0020.json.no_scale.jaccard_dissimilarity.nj
 ```
 
 The output files are:
@@ -191,8 +191,8 @@ test01.json.no_scale.jaccard_dissimilarity.nj.tree
 #### To create HTML report
 
 ```bash
-$ /home/user/cnidaria/scripts/report/stats_report.py test01.json \
-  /home/user/cnidaria/data/filelist.csv \
+$ /home/cnidaria/cnidaria/scripts/report/stats_report.py test01.json \
+  /home/cnidaria/cnidaria/data/filelist.csv \
   test01.json.no_scale.jaccard_dissimilarity.nj
 ```
 

@@ -88,11 +88,40 @@ OUT_DIR               /home/aflit001/dev/phylogenomics/phylogenomics_checkout/te
 OUT_FOLDER            test
 JELLYFISH             /home/aflit001/dev/phylogenomics/phylogenomics_checkout/src/libs/Jellyfish/bin//jellyfish
 
-INFOLDERS             /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_fumigatus /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_nidulans /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_niger /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_oryzae /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Candida_dubliniensis /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Candida_glabrata /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Cryptococcus_gattii /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Cryptococcus_neoformans /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Kluyveromyces_lactis /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Neurospora_crassa /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Saccharomyces_cerevisiae /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Schizosaccharomyces_pombe /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Yarrowia_lipolytica /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Zygosaccharomyces_rouxii
+INFOLDERS
+/home/cnidaria/cnidaria/test/data/Aspergillus_fumigatus
+/home/cnidaria/cnidaria/test/data/Aspergillus_nidulans
+/home/cnidaria/cnidaria/test/data/Aspergillus_niger 
+/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae 
+/home/cnidaria/cnidaria/test/data/Candida_dubliniensis 
+/home/cnidaria/cnidaria/test/data/Candida_glabrata
+/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii 
+/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans 
+/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis 
+/home/cnidaria/cnidaria/test/data/Neurospora_crassa 
+/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae 
+/home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe 
+/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica 
+/home/cnidaria/cnidaria/test/data/Zygosaccharomyces_rouxii
 
-INJF                  /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_fumigatus/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_nidulans/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_niger/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Aspergillus_oryzae/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Candida_dubliniensis/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Candida_glabrata/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Cryptococcus_gattii/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Cryptococcus_neoformans/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Kluyveromyces_lactis/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Neurospora_crassa/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Saccharomyces_cerevisiae/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Schizosaccharomyces_pombe/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Yarrowia_lipolytica/21.jf /home/aflit001/dev/phylogenomics/phylogenomics_checkout/test/data/Zygosaccharomyces_rouxii/21.jf
+INJF
+/home/cnidaria/cnidaria/test/data/Aspergillus_fumigatus/21.jf 
+/home/cnidaria/cnidaria/test/data/Aspergillus_nidulans/21.jf 
+/home/cnidaria/cnidaria/test/data/Aspergillus_niger/21.jf 
+/home/cnidaria/cnidaria/test/data/Aspergillus_oryzae/21.jf 
+/home/cnidaria/cnidaria/test/data/Candida_dubliniensis/21.jf 
+/home/cnidaria/cnidaria/test/data/Candida_glabrata/21.jf 
+/home/cnidaria/cnidaria/test/data/Cryptococcus_gattii/21.jf 
+/home/cnidaria/cnidaria/test/data/Cryptococcus_neoformans/21.jf 
+/home/cnidaria/cnidaria/test/data/Kluyveromyces_lactis/21.jf 
+/home/cnidaria/cnidaria/test/data/Neurospora_crassa/21.jf 
+/home/cnidaria/cnidaria/test/data/Saccharomyces_cerevisiae/21.jf /home/cnidaria/cnidaria/test/data/Schizosaccharomyces_pombe/21.jf 
+/home/cnidaria/cnidaria/test/data/Yarrowia_lipolytica/21.jf 
+/home/cnidaria/cnidaria/test/data/Zygosaccharomyces_rouxii/21.jf
+
 INCNE
 ```
+
 -7- Run make
 ```
 make

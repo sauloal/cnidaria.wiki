@@ -59,7 +59,7 @@ bash run.sh make print
 bash run.sh make -n
 ```
 
--7- run ```./run.sh make``` to analyse the data
+-7- run ```./run.sh make``` to analyse the data (Check [[Automatically|Run-Automatically]] for options)
 ```bash
 bash run.sh make
 ```

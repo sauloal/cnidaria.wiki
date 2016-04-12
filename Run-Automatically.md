@@ -27,25 +27,25 @@ make help
 AVAILABLE COMMANDS: all, clean, print, help, json, maker, jfs
 
 
-DATA_BASE             ?= data  - base path for input
-OUT_BASE              ?= out   - base path for output
-OUT_FOLDER            ?= test  - project name
-NUM_SAMPLE_ROWS       ?= 40000 - number of rows to sample if sampling, must be multiple of 4
-SAMPLEDATA                     - sample the data
+DATA_BASE             ?=data  - base path for input
+OUT_BASE              ?=out   - base path for output
+OUT_FOLDER            ?=test  - project name
+NUM_SAMPLE_ROWS       ?=40000 - number of rows to sample if sampling, must be multiple of 4
+SAMPLEDATA            ?=0     - sample the data
 
-CNIDARIA_NUM_PIECES   ?= 1     - number of pieces for cnidaria to multithread
-CNIDARIA_NOIMAGE      ?= 1     - do not export images
-CNIDARIA_GENDB        ?= 1     - create full database [slow]
-CNIDARIA_EXTRA_FILES  ?= 1     - add extra files to cnidaria
+CNIDARIA_NUM_PIECES   ?=1     - number of pieces for cnidaria to multithread
+CNIDARIA_DOIMAGE      ?=      - Export images (needs X11)
+CNIDARIA_GENDB        ?=      - create full database [slow]
+CNIDARIA_EXTRA_FILES  ?=      - add extra files to cnidaria
 
-JELLY_KMER_SIZE       ?= 21    - kmer size
-JELLY_HASH_SIZE       ?= 1G    - hash size
-JELLY_LOWER_COUNT_FA  ?= 1     - lower count for fastA files
-JELLY_LOWER_COUNT_FQ  ?= 2     - lower count for fastQ files
-JELLY_THREADS         ?= 5     - number of threads
-JELLY_COUNTER_LEN     ?= 7     - counter len
-JELLY_OUT_COUNTER_LEN ?= 1     - out counter len
-JELLY_NUM_FILES       ?= 300   - number of disk files
+JELLY_KMER_SIZE       ?=21    - kmer size
+JELLY_HASH_SIZE       ?=1G    - hash size
+JELLY_LOWER_COUNT_FA  ?=1     - lower count for fastA files
+JELLY_LOWER_COUNT_FQ  ?=2     - lower count for fastQ files
+JELLY_THREADS         ?=5     - number of threads
+JELLY_COUNTER_LEN     ?=7     - counter len
+JELLY_OUT_COUNTER_LEN ?=1     - out counter len
+JELLY_NUM_FILES       ?=300   - number of disk files
 ```
 
 So, to set the k-mer to 17, run:
@@ -53,9 +53,9 @@ So, to set the k-mer to 17, run:
 JELLY_KMER_SIZE=17 make
 ```
 
-To change the k-mer to 17, run cnidaria multithreaded with 2 threads and not generating images:
+To change the k-mer to 17, run cnidaria multithreaded with 2 threads and generating images:
 ```
-CNIDARIA_NUM_PIECES=2 JELLY_KMER_SIZE=17 CNIDARIA_NOIMAGE=1 make
+CNIDARIA_NUM_PIECES=2 JELLY_KMER_SIZE=17 CNIDARIA_DOIMAGE=1 make
 ```
 
 to see the parameters as they will be used:

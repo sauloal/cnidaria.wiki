@@ -77,13 +77,13 @@ test01.json.no_scale.jaccard_dissimilarity.nj.tree
 "version":8,                       => cnidaria file version
 "filetype":"cnidaria/json_matrix", => cnidaria file type
 "in_filenames":[                   => input k-mer files
-"/home/user/cnidaria/data/input/spp1.fas.21.jf", 
-"/home/user/cnidaria/data/input/spp2.fas.21.jf", 
-"/home/user/cnidaria/data/input/spp3.fas.21.jf", ],
+"/home/cnidaria/cnidaria/data/input/spp1.fas.21.jf", 
+"/home/cnidaria/cnidaria/data/input/spp2.fas.21.jf", 
+"/home/cnidaria/cnidaria/data/input/spp3.fas.21.jf", ],
 "src_filenames":[                  => input merge files (might not be the same as k-mer input files
-"/home/user/cnidaria/data/input/spp1.fas.21.jf", 
-"/home/user/cnidaria/data/input/spp2.fas.21.jf", 
-"/home/user/cnidaria/data/input/spp3.fas.21.jf", ],
+"/home/cnidaria/cnidaria/data/input/spp1.fas.21.jf", 
+"/home/cnidaria/cnidaria/data/input/spp2.fas.21.jf", 
+"/home/cnidaria/cnidaria/data/input/spp3.fas.21.jf", ],
 "num_kmer_total_spp":              => total number of k-mers per species
 [351226445,749965518,634623046],
 "num_kmer_valid_spp":              => total number of valid k-mers per species ( min_val >= count >= max_val )
@@ -111,6 +111,14 @@ JSON               = JSON string until the end of file (EOF) containing all vari
 srcipts cnidaria_cne_filter.py
 
 ```bash
+exe path        : ../scripts/cnidaria_cne_filter.py
+exe abs path    : /home/cnidaria/cnidaria/scripts/cnidaria_cne_filter.py
+exe dir         : /home/cnidaria/cnidaria/scripts
+venv dir        : /home/cnidaria/cnidaria/scripts/venv/lib
+venv dir c      : /home/cnidaria/cnidaria/scripts/venv/lib/libc4.8
+venv dir png    : /home/cnidaria/cnidaria/scripts/venv/lib/png
+site-package dir: /home/cnidaria/cnidaria/scripts/venv/lib/python2.7/site-packages
+ cnidaria reader: importing simplejson
 usage: cnidaria_cne_filter.py [-h] [--dry] [--titles TITLES] [--sep SEP]
                               [--out OUT] [--format {fasta,lst,tab}]
                               [--print_every PRINT_EVERY] [--piece PIECE]

@@ -9,12 +9,7 @@ Cnidaria can be run completely automatically using the Make system.
 
 set -xeu
 
-rm data/*/*.{jf,timming} || true
-find data/ -type d -exec chmod 777 {} \;
-
-rm -rf out    || true
-mkdir out     || true
-chmod 777 out
+docker run --rm -it --name cnidaria_running -v $PWD/data:/home/cnidaria/cnidaria/data/data -v $PWD/out:/home/cnidaria/cnidaria/data/out sauloal/cnidaria_full make $@
 ```
 
 ### clean.sh
@@ -23,7 +18,12 @@ chmod 777 out
 
 set -xeu
 
-docker run --rm -it --name cnidaria_running -v $PWD/data:/home/cnidaria/cnidaria/data/data -v $PWD/out:/home/cnidaria/cnidaria/data/out sauloal/cnidaria_full make -C data $@
+rm data/*/*.{jf,timming} || true
+find data/ -type d -exec chmod 777 {} \;
+
+rm -rf out    || true
+mkdir out     || true
+chmod 777 out
 ```
 
 -1- Create a data folder ```data```
